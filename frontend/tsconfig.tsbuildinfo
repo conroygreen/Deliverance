@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/context/BallotContext.tsx","./src/pages/Audit.tsx","./src/pages/Ballot.tsx","./src/pages/ElectionDetail.tsx","./src/pages/Elections.tsx","./src/pages/Home.tsx","./src/pages/Receipt.tsx","./src/pages/Review.tsx","./src/services/mockApi.ts"],"version":"5.9.3"}

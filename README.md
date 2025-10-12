@@ -60,6 +60,19 @@ The reference design targets EVM-compatible blockchains and L2 rollups for cost 
 ## Status
 Pre-alpha. Expect rapid iteration and breaking changes while the architecture and interfaces stabilize.
 
+## Frontend (prototype)
+
+A prototype web UI lives in `frontend/` and lets you explore the ballot flow with mock data.
+
+Try it locally:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open the printed local URL (usually http://localhost:5173).
 ## Contributing
 Contributions are welcome. Please open an issue to discuss features, cryptographic choices, or deployment models. Security researchers: responsible disclosure is appreciated—please report vulnerabilities privately first.
 

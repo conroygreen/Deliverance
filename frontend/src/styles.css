@@ -1,0 +1,15 @@
+:root{ --bg:#0b1020; --surface:#111833; --text:#e7ecff; --muted:#a8b0d6; --accent:#6ea8fe; }
+*{box-sizing:border-box}
+body{margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif; background:var(--bg); color:var(--text)}
+.app-header{ position:sticky; top:0; background:rgba(17,24,51,.8); backdrop-filter:saturate(150%) blur(6px); border-bottom:1px solid #1e2a55 }
+.nav{ display:flex; gap:1rem; align-items:center; padding:.75rem 1rem; max-width:960px; margin:0 auto }
+.brand{ font-weight:700; color:var(--text); text-decoration:none }
+.spacer{ flex:1 }
+.container{ max-width:960px; margin:1rem auto; padding:0 1rem }
+.list{ list-style:none; padding:0; margin:0; display:grid; gap:.75rem }
+.card{ border:1px solid #1e2a55; border-radius:8px; padding:1rem; background:#0e1530 }
+.btn, button.btn{ background:var(--accent); color:#08122a; font-weight:600; border:none; border-radius:6px; padding:.6rem .9rem; cursor:pointer; text-decoration:none; display:inline-block }
+.btn:hover{ filter:brightness(1.1) }
+.actions{ display:flex; gap:.75rem; align-items:center; margin-top:1rem }
+label.option{ display:flex; gap:.5rem; align-items:center; cursor:pointer }
+pre.code{ background:#0a0f22; padding:.75rem; border-radius:6px; border:1px solid #1e2a55; overflow:auto }
